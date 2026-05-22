@@ -1,0 +1,1485 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+
+designed using localmaze gui creator
+]=]
+
+local LMG2L = {};
+
+LMG2L["kernel_1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+LMG2L["kernel_1"]["Name"] = [[kernel]];
+LMG2L["kernel_1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+LMG2L["MotherGUI_2"] = Instance.new("Frame", LMG2L["kernel_1"]);
+LMG2L["MotherGUI_2"]["BorderSizePixel"] = 4;
+LMG2L["MotherGUI_2"]["BackgroundColor3"] = Color3.fromRGB(49, 49, 49);
+LMG2L["MotherGUI_2"]["Size"] = UDim2.new(0, 366, 0, 258);
+LMG2L["MotherGUI_2"]["Position"] = UDim2.new(0, 332, 0, 72);
+LMG2L["MotherGUI_2"]["BorderColor3"] = Color3.fromRGB(118, 118, 118);
+LMG2L["MotherGUI_2"]["Name"] = [[MotherGUI]];
+LMG2L["MotherGUI_2"]["BackgroundTransparency"] = 0.3;
+
+
+LMG2L["LocalScript_3"] = Instance.new("LocalScript", LMG2L["MotherGUI_2"]);
+
+
+
+LMG2L["Page 1_4"] = Instance.new("Frame", LMG2L["MotherGUI_2"]);
+LMG2L["Page 1_4"]["BorderSizePixel"] = 2;
+LMG2L["Page 1_4"]["BackgroundColor3"] = Color3.fromRGB(117, 117, 117);
+LMG2L["Page 1_4"]["Size"] = UDim2.new(0, 346, 0, 198);
+LMG2L["Page 1_4"]["Position"] = UDim2.new(0, 10, 0, 50);
+LMG2L["Page 1_4"]["BorderColor3"] = Color3.fromRGB(73, 73, 73);
+LMG2L["Page 1_4"]["Name"] = [[Page 1]];
+LMG2L["Page 1_4"]["BackgroundTransparency"] = 0.3;
+
+
+LMG2L["TextButton9_5"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton9_5"]["TextWrapped"] = true;
+LMG2L["TextButton9_5"]["BorderSizePixel"] = 2;
+LMG2L["TextButton9_5"]["TextSize"] = 13;
+LMG2L["TextButton9_5"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton9_5"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton9_5"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton9_5"]["Size"] = UDim2.new(0, 156, 0, 26);
+LMG2L["TextButton9_5"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton9_5"]["Text"] = [[SSP]];
+LMG2L["TextButton9_5"]["Name"] = [[TextButton9]];
+LMG2L["TextButton9_5"]["Position"] = UDim2.new(0, 186, 0, 110);
+
+
+LMG2L["LocalScript_6"] = Instance.new("LocalScript", LMG2L["TextButton9_5"]);
+
+
+
+LMG2L["TextButton7_7"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton7_7"]["BorderSizePixel"] = 2;
+LMG2L["TextButton7_7"]["TextSize"] = 10;
+LMG2L["TextButton7_7"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton7_7"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton7_7"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton7_7"]["Size"] = UDim2.new(0, 154, 0, 26);
+LMG2L["TextButton7_7"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton7_7"]["Text"] = [[Bombvest V2]];
+LMG2L["TextButton7_7"]["Name"] = [[TextButton7]];
+LMG2L["TextButton7_7"]["Position"] = UDim2.new(0, 186, 0, 40);
+
+
+LMG2L["LocalScript_8"] = Instance.new("LocalScript", LMG2L["TextButton7_7"]);
+
+
+
+LMG2L["TextButton2_9"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton2_9"]["BorderSizePixel"] = 2;
+LMG2L["TextButton2_9"]["TextSize"] = 10;
+LMG2L["TextButton2_9"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton2_9"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton2_9"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton2_9"]["Size"] = UDim2.new(0, 174, 0, 26);
+LMG2L["TextButton2_9"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton2_9"]["Text"] = [[Ro-Xploit V6]];
+LMG2L["TextButton2_9"]["Name"] = [[TextButton2]];
+LMG2L["TextButton2_9"]["Position"] = UDim2.new(0, 6, 0, 40);
+
+
+LMG2L["LocalScript_a"] = Instance.new("LocalScript", LMG2L["TextButton2_9"]);
+
+
+
+LMG2L["Back_b"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["Back_b"]["BorderSizePixel"] = 0;
+LMG2L["Back_b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Back_b"]["BackgroundTransparency"] = 1;
+LMG2L["Back_b"]["Size"] = UDim2.new(0, 24, 0, 20);
+LMG2L["Back_b"]["Text"] = [[<]];
+LMG2L["Back_b"]["Name"] = [[Back]];
+LMG2L["Back_b"]["Position"] = UDim2.new(0, 2, 0, 178);
+
+
+LMG2L["LocalScript_c"] = Instance.new("LocalScript", LMG2L["Back_b"]);
+
+
+
+LMG2L["SEClick_d"] = Instance.new("LocalScript", LMG2L["Back_b"]);
+LMG2L["SEClick_d"]["Name"] = [[SEClick]];
+
+
+LMG2L["TextButton8_e"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton8_e"]["TextWrapped"] = true;
+LMG2L["TextButton8_e"]["BorderSizePixel"] = 2;
+LMG2L["TextButton8_e"]["TextScaled"] = true;
+LMG2L["TextButton8_e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton8_e"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton8_e"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton8_e"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton8_e"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton8_e"]["Text"] = [[SSP Dex Explorer Edition]];
+LMG2L["TextButton8_e"]["Name"] = [[TextButton8]];
+LMG2L["TextButton8_e"]["Position"] = UDim2.new(0, 186, 0, 74);
+
+
+LMG2L["LocalScript_f"] = Instance.new("LocalScript", LMG2L["TextButton8_e"]);
+
+
+
+LMG2L["Page Name_10"] = Instance.new("TextLabel", LMG2L["Page 1_4"]);
+LMG2L["Page Name_10"]["BorderSizePixel"] = 0;
+LMG2L["Page Name_10"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Page Name_10"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Page Name_10"]["BackgroundTransparency"] = 1;
+LMG2L["Page Name_10"]["Size"] = UDim2.new(0, 102, 0, 16);
+LMG2L["Page Name_10"]["Text"] = [[Page 1]];
+LMG2L["Page Name_10"]["Name"] = [[Page Name]];
+LMG2L["Page Name_10"]["Position"] = UDim2.new(0, 122, 0, 178);
+
+
+LMG2L["UICorner_11"] = Instance.new("UICorner", LMG2L["Page Name_10"]);
+
+
+
+LMG2L["TextButton_12"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton_12"]["TextWrapped"] = true;
+LMG2L["TextButton_12"]["BorderSizePixel"] = 2;
+LMG2L["TextButton_12"]["TextSize"] = 10;
+LMG2L["TextButton_12"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton_12"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton_12"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton_12"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton_12"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton_12"]["Text"] = [[Shakes SSP]];
+LMG2L["TextButton_12"]["Position"] = UDim2.new(0, 6, 0, 6);
+
+
+LMG2L["LocalScript_13"] = Instance.new("LocalScript", LMG2L["TextButton_12"]);
+
+
+
+LMG2L["TextButton4_14"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton4_14"]["BorderSizePixel"] = 2;
+LMG2L["TextButton4_14"]["TextSize"] = 10;
+LMG2L["TextButton4_14"]["TextColor3"] = Color3.fromRGB(255, 252, 252);
+LMG2L["TextButton4_14"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton4_14"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton4_14"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton4_14"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton4_14"]["Text"] = [[BIPOLARIA By Hatai]];
+LMG2L["TextButton4_14"]["Name"] = [[TextButton4]];
+LMG2L["TextButton4_14"]["Position"] = UDim2.new(0, 6, 0, 108);
+
+
+LMG2L["LocalScript_15"] = Instance.new("LocalScript", LMG2L["TextButton4_14"]);
+
+
+
+LMG2L["Next_16"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["Next_16"]["BorderSizePixel"] = 0;
+LMG2L["Next_16"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Next_16"]["BackgroundTransparency"] = 1;
+LMG2L["Next_16"]["Size"] = UDim2.new(0, 20, 0, 18);
+LMG2L["Next_16"]["Text"] = [[>]];
+LMG2L["Next_16"]["Name"] = [[Next]];
+LMG2L["Next_16"]["Position"] = UDim2.new(0, 322, 0, 180);
+
+
+LMG2L["LocalScript_17"] = Instance.new("LocalScript", LMG2L["Next_16"]);
+
+
+
+LMG2L["SEClick_18"] = Instance.new("LocalScript", LMG2L["Next_16"]);
+LMG2L["SEClick_18"]["Name"] = [[SEClick]];
+
+
+LMG2L["TextButton10_19"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton10_19"]["TextWrapped"] = true;
+LMG2L["TextButton10_19"]["BorderSizePixel"] = 2;
+LMG2L["TextButton10_19"]["TextScaled"] = true;
+LMG2L["TextButton10_19"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton10_19"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton10_19"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton10_19"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton10_19"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton10_19"]["Text"] = [[SSP By Erased_Luah4x]];
+LMG2L["TextButton10_19"]["Name"] = [[TextButton10]];
+LMG2L["TextButton10_19"]["Position"] = UDim2.new(0, 186, 0, 144);
+
+
+LMG2L["LocalScript_1a"] = Instance.new("LocalScript", LMG2L["TextButton10_19"]);
+
+
+
+LMG2L["TextButton6_1b"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton6_1b"]["BorderSizePixel"] = 2;
+LMG2L["TextButton6_1b"]["TextSize"] = 10;
+LMG2L["TextButton6_1b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton6_1b"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton6_1b"]["OpenTypeFeatures"] = [[TextButton6]];
+LMG2L["TextButton6_1b"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton6_1b"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton6_1b"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton6_1b"]["Text"] = [[Bombvest V1]];
+LMG2L["TextButton6_1b"]["Name"] = [[TextButton6]];
+LMG2L["TextButton6_1b"]["Position"] = UDim2.new(0, 186, 0, 6);
+
+
+LMG2L["LocalScript_1c"] = Instance.new("LocalScript", LMG2L["TextButton6_1b"]);
+
+
+
+LMG2L["TextButton5_1d"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton5_1d"]["BorderSizePixel"] = 2;
+LMG2L["TextButton5_1d"]["TextSize"] = 10;
+LMG2L["TextButton5_1d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton5_1d"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton5_1d"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton5_1d"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton5_1d"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton5_1d"]["Text"] = [[Mobile Keyboard]];
+LMG2L["TextButton5_1d"]["Name"] = [[TextButton5]];
+LMG2L["TextButton5_1d"]["Position"] = UDim2.new(0, 6, 0, 144);
+
+
+LMG2L["LocalScript_1e"] = Instance.new("LocalScript", LMG2L["TextButton5_1d"]);
+
+
+
+LMG2L["TextButton3_1f"] = Instance.new("TextButton", LMG2L["Page 1_4"]);
+LMG2L["TextButton3_1f"]["BorderSizePixel"] = 2;
+LMG2L["TextButton3_1f"]["TextSize"] = 10;
+LMG2L["TextButton3_1f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton3_1f"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton3_1f"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton3_1f"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton3_1f"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton3_1f"]["Text"] = [[Polaria LUA]];
+LMG2L["TextButton3_1f"]["Name"] = [[TextButton3]];
+LMG2L["TextButton3_1f"]["Position"] = UDim2.new(0, 6, 0, 74);
+
+
+LMG2L["LocalScript_20"] = Instance.new("LocalScript", LMG2L["TextButton3_1f"]);
+
+
+
+LMG2L["Subtext_21"] = Instance.new("TextLabel", LMG2L["MotherGUI_2"]);
+LMG2L["Subtext_21"]["TextWrapped"] = true;
+LMG2L["Subtext_21"]["BorderSizePixel"] = 0;
+LMG2L["Subtext_21"]["TextTransparency"] = 0.1;
+LMG2L["Subtext_21"]["TextScaled"] = true;
+LMG2L["Subtext_21"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Subtext_21"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["Subtext_21"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Subtext_21"]["BackgroundTransparency"] = 1;
+LMG2L["Subtext_21"]["Size"] = UDim2.new(0, 106, 0, 24);
+LMG2L["Subtext_21"]["BorderColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Subtext_21"]["Text"] = [[Private]];
+LMG2L["Subtext_21"]["Name"] = [[Subtext]];
+LMG2L["Subtext_21"]["Position"] = UDim2.new(0, 186, 0, 20);
+
+
+LMG2L["Page 2_22"] = Instance.new("Frame", LMG2L["MotherGUI_2"]);
+LMG2L["Page 2_22"]["Visible"] = false;
+LMG2L["Page 2_22"]["BorderSizePixel"] = 2;
+LMG2L["Page 2_22"]["BackgroundColor3"] = Color3.fromRGB(117, 117, 117);
+LMG2L["Page 2_22"]["Size"] = UDim2.new(0, 346, 0, 198);
+LMG2L["Page 2_22"]["Position"] = UDim2.new(0, 10, 0, 50);
+LMG2L["Page 2_22"]["BorderColor3"] = Color3.fromRGB(73, 73, 73);
+LMG2L["Page 2_22"]["Name"] = [[Page 2]];
+LMG2L["Page 2_22"]["BackgroundTransparency"] = 0.3;
+
+
+LMG2L["TextButton9_23"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton9_23"]["TextWrapped"] = true;
+LMG2L["TextButton9_23"]["BorderSizePixel"] = 2;
+LMG2L["TextButton9_23"]["TextSize"] = 13;
+LMG2L["TextButton9_23"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton9_23"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton9_23"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton9_23"]["Size"] = UDim2.new(0, 156, 0, 26);
+LMG2L["TextButton9_23"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton9_23"]["Text"] = [[Mario Hub]];
+LMG2L["TextButton9_23"]["Name"] = [[TextButton9]];
+LMG2L["TextButton9_23"]["Position"] = UDim2.new(0, 186, 0, 110);
+
+
+LMG2L["LocalScript_24"] = Instance.new("LocalScript", LMG2L["TextButton9_23"]);
+
+
+
+LMG2L["TextButton7_25"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton7_25"]["BorderSizePixel"] = 2;
+LMG2L["TextButton7_25"]["TextSize"] = 10;
+LMG2L["TextButton7_25"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton7_25"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton7_25"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton7_25"]["Size"] = UDim2.new(0, 154, 0, 26);
+LMG2L["TextButton7_25"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton7_25"]["Text"] = [[Elysian Executor]];
+LMG2L["TextButton7_25"]["Name"] = [[TextButton7]];
+LMG2L["TextButton7_25"]["Position"] = UDim2.new(0, 186, 0, 40);
+
+
+LMG2L["LocalScript_26"] = Instance.new("LocalScript", LMG2L["TextButton7_25"]);
+
+
+
+LMG2L["Back_27"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["Back_27"]["BorderSizePixel"] = 0;
+LMG2L["Back_27"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Back_27"]["BackgroundTransparency"] = 1;
+LMG2L["Back_27"]["Size"] = UDim2.new(0, 24, 0, 20);
+LMG2L["Back_27"]["Text"] = [[<]];
+LMG2L["Back_27"]["Name"] = [[Back]];
+LMG2L["Back_27"]["Position"] = UDim2.new(0, 2, 0, 178);
+
+
+LMG2L["LocalScript_28"] = Instance.new("LocalScript", LMG2L["Back_27"]);
+
+
+
+LMG2L["SEClick_29"] = Instance.new("LocalScript", LMG2L["Back_27"]);
+LMG2L["SEClick_29"]["Name"] = [[SEClick]];
+
+
+LMG2L["Textbutton2_2a"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["Textbutton2_2a"]["BorderSizePixel"] = 2;
+LMG2L["Textbutton2_2a"]["TextSize"] = 10;
+LMG2L["Textbutton2_2a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Textbutton2_2a"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["Textbutton2_2a"]["BackgroundTransparency"] = 0.8;
+LMG2L["Textbutton2_2a"]["Size"] = UDim2.new(0, 174, 0, 26);
+LMG2L["Textbutton2_2a"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["Textbutton2_2a"]["Text"] = [[Stummy Guns]];
+LMG2L["Textbutton2_2a"]["Name"] = [[Textbutton2]];
+LMG2L["Textbutton2_2a"]["Position"] = UDim2.new(0, 6, 0, 40);
+
+
+LMG2L["LocalScript_2b"] = Instance.new("LocalScript", LMG2L["Textbutton2_2a"]);
+
+
+
+LMG2L["Page Name_2c"] = Instance.new("TextLabel", LMG2L["Page 2_22"]);
+LMG2L["Page Name_2c"]["BorderSizePixel"] = 0;
+LMG2L["Page Name_2c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Page Name_2c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Page Name_2c"]["BackgroundTransparency"] = 1;
+LMG2L["Page Name_2c"]["Size"] = UDim2.new(0, 102, 0, 16);
+LMG2L["Page Name_2c"]["Text"] = [[Page 1]];
+LMG2L["Page Name_2c"]["Name"] = [[Page Name]];
+LMG2L["Page Name_2c"]["Position"] = UDim2.new(0, 122, 0, 178);
+
+
+LMG2L["UICorner_2d"] = Instance.new("UICorner", LMG2L["Page Name_2c"]);
+
+
+
+LMG2L["TextButton_2e"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton_2e"]["TextWrapped"] = true;
+LMG2L["TextButton_2e"]["BorderSizePixel"] = 2;
+LMG2L["TextButton_2e"]["TextSize"] = 10;
+LMG2L["TextButton_2e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton_2e"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton_2e"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton_2e"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton_2e"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton_2e"]["Text"] = [[Red Sword PicAxe]];
+LMG2L["TextButton_2e"]["Position"] = UDim2.new(0, 6, 0, 6);
+
+
+LMG2L["LocalScript_2f"] = Instance.new("LocalScript", LMG2L["TextButton_2e"]);
+
+
+
+LMG2L["TextButton4_30"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton4_30"]["BorderSizePixel"] = 2;
+LMG2L["TextButton4_30"]["TextSize"] = 10;
+LMG2L["TextButton4_30"]["TextColor3"] = Color3.fromRGB(255, 252, 252);
+LMG2L["TextButton4_30"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton4_30"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton4_30"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton4_30"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton4_30"]["Text"] = [[Polaria By 00de0l]];
+LMG2L["TextButton4_30"]["Name"] = [[TextButton4]];
+LMG2L["TextButton4_30"]["Position"] = UDim2.new(0, 6, 0, 108);
+
+
+LMG2L["LocalScript_31"] = Instance.new("LocalScript", LMG2L["TextButton4_30"]);
+
+
+
+LMG2L["TextButton10_32"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton10_32"]["TextWrapped"] = true;
+LMG2L["TextButton10_32"]["BorderSizePixel"] = 2;
+LMG2L["TextButton10_32"]["TextSize"] = 13;
+LMG2L["TextButton10_32"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton10_32"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton10_32"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton10_32"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton10_32"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton10_32"]["Text"] = [[Proxy Hub]];
+LMG2L["TextButton10_32"]["Name"] = [[TextButton10]];
+LMG2L["TextButton10_32"]["Position"] = UDim2.new(0, 186, 0, 144);
+
+
+LMG2L["LocalScript_33"] = Instance.new("LocalScript", LMG2L["TextButton10_32"]);
+
+
+
+LMG2L["Next_34"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["Next_34"]["BorderSizePixel"] = 0;
+LMG2L["Next_34"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Next_34"]["BackgroundTransparency"] = 1;
+LMG2L["Next_34"]["Size"] = UDim2.new(0, 20, 0, 18);
+LMG2L["Next_34"]["Text"] = [[>]];
+LMG2L["Next_34"]["Name"] = [[Next]];
+LMG2L["Next_34"]["Position"] = UDim2.new(0, 322, 0, 180);
+
+
+LMG2L["LocalScript_35"] = Instance.new("LocalScript", LMG2L["Next_34"]);
+
+
+
+LMG2L["SEClick_36"] = Instance.new("LocalScript", LMG2L["Next_34"]);
+LMG2L["SEClick_36"]["Name"] = [[SEClick]];
+
+
+LMG2L["TextButton6_37"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton6_37"]["BorderSizePixel"] = 2;
+LMG2L["TextButton6_37"]["TextSize"] = 10;
+LMG2L["TextButton6_37"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton6_37"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton6_37"]["OpenTypeFeatures"] = [[TextButton6]];
+LMG2L["TextButton6_37"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton6_37"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton6_37"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton6_37"]["Text"] = [[LuaMayG*y v4.1]];
+LMG2L["TextButton6_37"]["Name"] = [[TextButton6]];
+LMG2L["TextButton6_37"]["Position"] = UDim2.new(0, 186, 0, 6);
+
+
+LMG2L["LocalScript_38"] = Instance.new("LocalScript", LMG2L["TextButton6_37"]);
+
+
+
+LMG2L["TextButton5_39"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton5_39"]["BorderSizePixel"] = 2;
+LMG2L["TextButton5_39"]["TextSize"] = 10;
+LMG2L["TextButton5_39"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton5_39"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton5_39"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton5_39"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton5_39"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton5_39"]["Text"] = [[MLG 2520 Gun]];
+LMG2L["TextButton5_39"]["Name"] = [[TextButton5]];
+LMG2L["TextButton5_39"]["Position"] = UDim2.new(0, 6, 0, 144);
+
+
+LMG2L["LocalScript_3a"] = Instance.new("LocalScript", LMG2L["TextButton5_39"]);
+
+
+
+LMG2L["TextButton8_3b"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton8_3b"]["TextWrapped"] = true;
+LMG2L["TextButton8_3b"]["BorderSizePixel"] = 2;
+LMG2L["TextButton8_3b"]["TextSize"] = 3;
+LMG2L["TextButton8_3b"]["TextScaled"] = true;
+LMG2L["TextButton8_3b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton8_3b"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton8_3b"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton8_3b"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton8_3b"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton8_3b"]["Text"] = [[Anonymous Particlez]];
+LMG2L["TextButton8_3b"]["Name"] = [[TextButton8]];
+LMG2L["TextButton8_3b"]["Position"] = UDim2.new(0, 186, 0, 74);
+
+
+LMG2L["LocalScript_3c"] = Instance.new("LocalScript", LMG2L["TextButton8_3b"]);
+
+
+
+LMG2L["TextButton3_3d"] = Instance.new("TextButton", LMG2L["Page 2_22"]);
+LMG2L["TextButton3_3d"]["BorderSizePixel"] = 2;
+LMG2L["TextButton3_3d"]["TextSize"] = 10;
+LMG2L["TextButton3_3d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton3_3d"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton3_3d"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton3_3d"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton3_3d"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton3_3d"]["Text"] = [[Obunga]];
+LMG2L["TextButton3_3d"]["Name"] = [[TextButton3]];
+LMG2L["TextButton3_3d"]["Position"] = UDim2.new(0, 6, 0, 74);
+
+
+LMG2L["LocalScript_3e"] = Instance.new("LocalScript", LMG2L["TextButton3_3d"]);
+
+
+
+LMG2L["Subtext2_3f"] = Instance.new("TextLabel", LMG2L["MotherGUI_2"]);
+LMG2L["Subtext2_3f"]["TextWrapped"] = true;
+LMG2L["Subtext2_3f"]["BorderSizePixel"] = 0;
+LMG2L["Subtext2_3f"]["TextScaled"] = true;
+LMG2L["Subtext2_3f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Subtext2_3f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["Subtext2_3f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Subtext2_3f"]["BackgroundTransparency"] = 1;
+LMG2L["Subtext2_3f"]["Size"] = UDim2.new(0, 106, 0, 12);
+LMG2L["Subtext2_3f"]["Text"] = [[By Icey7]];
+LMG2L["Subtext2_3f"]["Name"] = [[Subtext2]];
+LMG2L["Subtext2_3f"]["Position"] = UDim2.new(0, 170, 0, 8);
+
+
+LMG2L["ImageLabel_40"] = Instance.new("ImageLabel", LMG2L["MotherGUI_2"]);
+LMG2L["ImageLabel_40"]["ZIndex"] = 0;
+LMG2L["ImageLabel_40"]["BorderSizePixel"] = 0;
+LMG2L["ImageLabel_40"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- LMG2L["ImageLabel_40"]["ImageContent"] = ;
+LMG2L["ImageLabel_40"]["Image"] = [[rbxassetid://92317792814132]];
+LMG2L["ImageLabel_40"]["Size"] = UDim2.new(0, 126, 0, 126);
+LMG2L["ImageLabel_40"]["BackgroundTransparency"] = 1;
+LMG2L["ImageLabel_40"]["Position"] = UDim2.new(0, -84, 0, -64);
+
+
+LMG2L["LocalScript_41"] = Instance.new("LocalScript", LMG2L["ImageLabel_40"]);
+
+
+
+LMG2L["CreditsGUI_42"] = Instance.new("Frame", LMG2L["MotherGUI_2"]);
+LMG2L["CreditsGUI_42"]["Visible"] = false;
+LMG2L["CreditsGUI_42"]["ZIndex"] = 999;
+LMG2L["CreditsGUI_42"]["BorderSizePixel"] = 4;
+LMG2L["CreditsGUI_42"]["BackgroundColor3"] = Color3.fromRGB(49, 49, 49);
+LMG2L["CreditsGUI_42"]["Size"] = UDim2.new(0, 366, 0, 258);
+LMG2L["CreditsGUI_42"]["Position"] = UDim2.new(0, 2, 0, 0);
+LMG2L["CreditsGUI_42"]["BorderColor3"] = Color3.fromRGB(118, 118, 118);
+LMG2L["CreditsGUI_42"]["Name"] = [[CreditsGUI]];
+LMG2L["CreditsGUI_42"]["BackgroundTransparency"] = 0.3;
+
+
+LMG2L["TextGUI_43"] = Instance.new("Frame", LMG2L["CreditsGUI_42"]);
+LMG2L["TextGUI_43"]["BorderSizePixel"] = 2;
+LMG2L["TextGUI_43"]["BackgroundColor3"] = Color3.fromRGB(132, 132, 132);
+LMG2L["TextGUI_43"]["Size"] = UDim2.new(0, 136, 0, 234);
+LMG2L["TextGUI_43"]["Position"] = UDim2.new(0, 12, 0, 8);
+LMG2L["TextGUI_43"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextGUI_43"]["Name"] = [[TextGUI]];
+LMG2L["TextGUI_43"]["BackgroundTransparency"] = 0.8;
+
+
+LMG2L["ImageLabel_44"] = Instance.new("ImageLabel", LMG2L["CreditsGUI_42"]);
+LMG2L["ImageLabel_44"]["Interactable"] = false;
+LMG2L["ImageLabel_44"]["BorderSizePixel"] = 0;
+LMG2L["ImageLabel_44"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["ImageLabel_44"]["Size"] = UDim2.new(0, 200, 0, 200);
+LMG2L["ImageLabel_44"]["BackgroundTransparency"] = 1;
+LMG2L["ImageLabel_44"]["Position"] = UDim2.new(0, 154, 0, 44);
+
+
+LMG2L["LocalScript_45"] = Instance.new("LocalScript", LMG2L["ImageLabel_44"]);
+
+
+
+LMG2L["TextLabel3_46"] = Instance.new("TextLabel", LMG2L["CreditsGUI_42"]);
+LMG2L["TextLabel3_46"]["TextWrapped"] = true;
+LMG2L["TextLabel3_46"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel3_46"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel3_46"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel3_46"]["BackgroundTransparency"] = 1;
+LMG2L["TextLabel3_46"]["Size"] = UDim2.new(0, 174, 0, 36);
+LMG2L["TextLabel3_46"]["Text"] = [[© 2026 Project Kernel
+Created by Icey7
+All Rights Reserved]];
+LMG2L["TextLabel3_46"]["Name"] = [[TextLabel3]];
+LMG2L["TextLabel3_46"]["Position"] = UDim2.new(0, 168, 0, 212);
+
+
+LMG2L["TextLabel2_47"] = Instance.new("TextLabel", LMG2L["CreditsGUI_42"]);
+LMG2L["TextLabel2_47"]["TextWrapped"] = true;
+LMG2L["TextLabel2_47"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel2_47"]["TextScaled"] = true;
+LMG2L["TextLabel2_47"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel2_47"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["TextLabel2_47"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel2_47"]["BackgroundTransparency"] = 1;
+LMG2L["TextLabel2_47"]["Size"] = UDim2.new(0, 178, 0, 44);
+LMG2L["TextLabel2_47"]["Text"] = [[Thank You For Using My GUI!]];
+LMG2L["TextLabel2_47"]["Name"] = [[TextLabel2]];
+LMG2L["TextLabel2_47"]["Position"] = UDim2.new(0, 166, 0, 8);
+
+
+LMG2L["TextLabel_48"] = Instance.new("TextLabel", LMG2L["CreditsGUI_42"]);
+LMG2L["TextLabel_48"]["TextWrapped"] = true;
+LMG2L["TextLabel_48"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_48"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+LMG2L["TextLabel_48"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_48"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_48"]["BackgroundTransparency"] = 1;
+LMG2L["TextLabel_48"]["Size"] = UDim2.new(0, 120, 0, 222);
+LMG2L["TextLabel_48"]["Text"] = [[== CREDITS ==
+
+Owner / GUI:
+Icey7
+
+Script Sources:
+• ScriptBlox
+• Project Megma
+• Cleon
+
+Sound Effects:
+Roblox Creator Store
+
+Inspired By:
+Project Megma
+
+TikTok:
+_.iceddy
+
+Version:
+v1]];
+LMG2L["TextLabel_48"]["Position"] = UDim2.new(0, 18, 0, 16);
+
+
+LMG2L["Credits_49"] = Instance.new("TextButton", LMG2L["MotherGUI_2"]);
+LMG2L["Credits_49"]["TextWrapped"] = true;
+LMG2L["Credits_49"]["BorderSizePixel"] = 2;
+LMG2L["Credits_49"]["TextSize"] = 13;
+LMG2L["Credits_49"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Credits_49"]["BackgroundColor3"] = Color3.fromRGB(113, 113, 113);
+LMG2L["Credits_49"]["BackgroundTransparency"] = 0.6;
+LMG2L["Credits_49"]["Size"] = UDim2.new(0, 74, 0, 34);
+LMG2L["Credits_49"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["Credits_49"]["Text"] = [[Credits]];
+LMG2L["Credits_49"]["Name"] = [[Credits]];
+LMG2L["Credits_49"]["Position"] = UDim2.new(0, 284, 0, 8);
+
+
+LMG2L["LocalScript_4a"] = Instance.new("LocalScript", LMG2L["Credits_49"]);
+
+
+
+LMG2L["SEClick_4b"] = Instance.new("LocalScript", LMG2L["Credits_49"]);
+LMG2L["SEClick_4b"]["Name"] = [[SEClick]];
+
+
+LMG2L["Title_4c"] = Instance.new("TextLabel", LMG2L["MotherGUI_2"]);
+LMG2L["Title_4c"]["TextWrapped"] = true;
+LMG2L["Title_4c"]["BorderSizePixel"] = 2;
+LMG2L["Title_4c"]["TextScaled"] = true;
+LMG2L["Title_4c"]["BackgroundColor3"] = Color3.fromRGB(110, 110, 110);
+LMG2L["Title_4c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Title_4c"]["Size"] = UDim2.new(0, 182, 0, 34);
+LMG2L["Title_4c"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["Title_4c"]["Text"] = [[Project Kernel]];
+LMG2L["Title_4c"]["Name"] = [[Title]];
+LMG2L["Title_4c"]["Position"] = UDim2.new(0, 10, 0, 8);
+
+
+LMG2L["UIDragDetector_4d"] = Instance.new("UIDragDetector", LMG2L["MotherGUI_2"]);
+
+
+
+LMG2L["Page 3_4e"] = Instance.new("Frame", LMG2L["MotherGUI_2"]);
+LMG2L["Page 3_4e"]["Visible"] = false;
+LMG2L["Page 3_4e"]["BorderSizePixel"] = 2;
+LMG2L["Page 3_4e"]["BackgroundColor3"] = Color3.fromRGB(117, 117, 117);
+LMG2L["Page 3_4e"]["Size"] = UDim2.new(0, 346, 0, 198);
+LMG2L["Page 3_4e"]["Position"] = UDim2.new(0, 10, 0, 50);
+LMG2L["Page 3_4e"]["BorderColor3"] = Color3.fromRGB(73, 73, 73);
+LMG2L["Page 3_4e"]["Name"] = [[Page 3]];
+LMG2L["Page 3_4e"]["BackgroundTransparency"] = 0.3;
+
+
+LMG2L["TextButton9_4f"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton9_4f"]["TextWrapped"] = true;
+LMG2L["TextButton9_4f"]["BorderSizePixel"] = 2;
+LMG2L["TextButton9_4f"]["TextSize"] = 10;
+LMG2L["TextButton9_4f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton9_4f"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton9_4f"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton9_4f"]["Size"] = UDim2.new(0, 156, 0, 26);
+LMG2L["TextButton9_4f"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton9_4f"]["Text"] = [[Private Gui by 005n5n77]];
+LMG2L["TextButton9_4f"]["Name"] = [[TextButton9]];
+LMG2L["TextButton9_4f"]["Position"] = UDim2.new(0, 186, 0, 110);
+
+
+LMG2L["LocalScript_50"] = Instance.new("LocalScript", LMG2L["TextButton9_4f"]);
+
+
+
+LMG2L["TextButton7_51"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton7_51"]["TextWrapped"] = true;
+LMG2L["TextButton7_51"]["BorderSizePixel"] = 2;
+LMG2L["TextButton7_51"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton7_51"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton7_51"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton7_51"]["Size"] = UDim2.new(0, 154, 0, 26);
+LMG2L["TextButton7_51"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton7_51"]["Text"] = [[L00L X Superx Gui (No Trade and No Script!)]];
+LMG2L["TextButton7_51"]["Name"] = [[TextButton7]];
+LMG2L["TextButton7_51"]["Position"] = UDim2.new(0, 186, 0, 40);
+
+
+LMG2L["LocalScript_52"] = Instance.new("LocalScript", LMG2L["TextButton7_51"]);
+
+
+
+LMG2L["Back_53"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["Back_53"]["BorderSizePixel"] = 0;
+LMG2L["Back_53"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Back_53"]["BackgroundTransparency"] = 1;
+LMG2L["Back_53"]["Size"] = UDim2.new(0, 24, 0, 20);
+LMG2L["Back_53"]["Text"] = [[<]];
+LMG2L["Back_53"]["Name"] = [[Back]];
+LMG2L["Back_53"]["Position"] = UDim2.new(0, 2, 0, 178);
+
+
+LMG2L["LocalScript_54"] = Instance.new("LocalScript", LMG2L["Back_53"]);
+
+
+
+LMG2L["SEClick_55"] = Instance.new("LocalScript", LMG2L["Back_53"]);
+LMG2L["SEClick_55"]["Name"] = [[SEClick]];
+
+
+LMG2L["Textbutton2_56"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["Textbutton2_56"]["BorderSizePixel"] = 2;
+LMG2L["Textbutton2_56"]["TextSize"] = 10;
+LMG2L["Textbutton2_56"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Textbutton2_56"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["Textbutton2_56"]["BackgroundTransparency"] = 0.8;
+LMG2L["Textbutton2_56"]["Size"] = UDim2.new(0, 174, 0, 26);
+LMG2L["Textbutton2_56"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["Textbutton2_56"]["Text"] = [[Project Duck Ultimate]];
+LMG2L["Textbutton2_56"]["Name"] = [[Textbutton2]];
+LMG2L["Textbutton2_56"]["Position"] = UDim2.new(0, 6, 0, 40);
+
+
+LMG2L["LocalScript_57"] = Instance.new("LocalScript", LMG2L["Textbutton2_56"]);
+
+
+
+LMG2L["Page Name_58"] = Instance.new("TextLabel", LMG2L["Page 3_4e"]);
+LMG2L["Page Name_58"]["BorderSizePixel"] = 0;
+LMG2L["Page Name_58"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Page Name_58"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Page Name_58"]["BackgroundTransparency"] = 1;
+LMG2L["Page Name_58"]["Size"] = UDim2.new(0, 102, 0, 16);
+LMG2L["Page Name_58"]["Text"] = [[Page 1]];
+LMG2L["Page Name_58"]["Name"] = [[Page Name]];
+LMG2L["Page Name_58"]["Position"] = UDim2.new(0, 122, 0, 178);
+
+
+LMG2L["UICorner_59"] = Instance.new("UICorner", LMG2L["Page Name_58"]);
+
+
+
+LMG2L["TextButton_5a"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton_5a"]["TextWrapped"] = true;
+LMG2L["TextButton_5a"]["BorderSizePixel"] = 2;
+LMG2L["TextButton_5a"]["TextSize"] = 10;
+LMG2L["TextButton_5a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton_5a"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton_5a"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton_5a"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton_5a"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton_5a"]["Text"] = [[Project Shiba]];
+LMG2L["TextButton_5a"]["Position"] = UDim2.new(0, 6, 0, 6);
+
+
+LMG2L["LocalScript_5b"] = Instance.new("LocalScript", LMG2L["TextButton_5a"]);
+
+
+
+LMG2L["TextButton4_5c"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton4_5c"]["BorderSizePixel"] = 2;
+LMG2L["TextButton4_5c"]["TextColor3"] = Color3.fromRGB(255, 252, 252);
+LMG2L["TextButton4_5c"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton4_5c"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton4_5c"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton4_5c"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton4_5c"]["Text"] = [[The Two Brothers {Private GUI}]];
+LMG2L["TextButton4_5c"]["Name"] = [[TextButton4]];
+LMG2L["TextButton4_5c"]["Position"] = UDim2.new(0, 6, 0, 108);
+
+
+LMG2L["LocalScript_5d"] = Instance.new("LocalScript", LMG2L["TextButton4_5c"]);
+
+
+
+LMG2L["TextButton10_5e"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton10_5e"]["TextWrapped"] = true;
+LMG2L["TextButton10_5e"]["BorderSizePixel"] = 2;
+LMG2L["TextButton10_5e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton10_5e"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton10_5e"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton10_5e"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton10_5e"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton10_5e"]["Text"] = [[L00L Super Duper Private GUI V3]];
+LMG2L["TextButton10_5e"]["Name"] = [[TextButton10]];
+LMG2L["TextButton10_5e"]["Position"] = UDim2.new(0, 186, 0, 144);
+
+
+LMG2L["LocalScript_5f"] = Instance.new("LocalScript", LMG2L["TextButton10_5e"]);
+
+
+
+LMG2L["Next_60"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["Next_60"]["BorderSizePixel"] = 0;
+LMG2L["Next_60"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Next_60"]["BackgroundTransparency"] = 1;
+LMG2L["Next_60"]["Size"] = UDim2.new(0, 20, 0, 18);
+LMG2L["Next_60"]["Text"] = [[>]];
+LMG2L["Next_60"]["Name"] = [[Next]];
+LMG2L["Next_60"]["Position"] = UDim2.new(0, 322, 0, 180);
+
+
+LMG2L["LocalScript_61"] = Instance.new("LocalScript", LMG2L["Next_60"]);
+
+
+
+LMG2L["SEClick_62"] = Instance.new("LocalScript", LMG2L["Next_60"]);
+LMG2L["SEClick_62"]["Name"] = [[SEClick]];
+
+
+LMG2L["TextButton6_63"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton6_63"]["TextWrapped"] = true;
+LMG2L["TextButton6_63"]["BorderSizePixel"] = 2;
+LMG2L["TextButton6_63"]["TextSize"] = 7;
+LMG2L["TextButton6_63"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton6_63"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton6_63"]["OpenTypeFeatures"] = [[TextButton6]];
+LMG2L["TextButton6_63"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton6_63"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton6_63"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton6_63"]["Text"] = [[Superx and L00L Private Gui (No Trade!)]];
+LMG2L["TextButton6_63"]["Name"] = [[TextButton6]];
+LMG2L["TextButton6_63"]["Position"] = UDim2.new(0, 186, 0, 6);
+
+
+LMG2L["LocalScript_64"] = Instance.new("LocalScript", LMG2L["TextButton6_63"]);
+
+
+
+LMG2L["TextButton5_65"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton5_65"]["TextWrapped"] = true;
+LMG2L["TextButton5_65"]["BorderSizePixel"] = 2;
+LMG2L["TextButton5_65"]["TextSize"] = 7;
+LMG2L["TextButton5_65"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton5_65"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton5_65"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton5_65"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton5_65"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton5_65"]["Text"] = [[Super Uper Duper Private Gui by c00lkid]];
+LMG2L["TextButton5_65"]["Name"] = [[TextButton5]];
+LMG2L["TextButton5_65"]["Position"] = UDim2.new(0, 6, 0, 144);
+
+
+LMG2L["LocalScript_66"] = Instance.new("LocalScript", LMG2L["TextButton5_65"]);
+
+
+
+LMG2L["TextButton8_67"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton8_67"]["TextWrapped"] = true;
+LMG2L["TextButton8_67"]["BorderSizePixel"] = 2;
+LMG2L["TextButton8_67"]["TextSize"] = 3;
+LMG2L["TextButton8_67"]["TextScaled"] = true;
+LMG2L["TextButton8_67"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton8_67"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton8_67"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton8_67"]["Size"] = UDim2.new(0, 154, 0, 28);
+LMG2L["TextButton8_67"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton8_67"]["Text"] = [[Private GUI By Cle0n]];
+LMG2L["TextButton8_67"]["Name"] = [[TextButton8]];
+LMG2L["TextButton8_67"]["Position"] = UDim2.new(0, 186, 0, 74);
+
+
+LMG2L["LocalScript_68"] = Instance.new("LocalScript", LMG2L["TextButton8_67"]);
+
+
+
+LMG2L["TextButton3_69"] = Instance.new("TextButton", LMG2L["Page 3_4e"]);
+LMG2L["TextButton3_69"]["BorderSizePixel"] = 2;
+LMG2L["TextButton3_69"]["TextSize"] = 10;
+LMG2L["TextButton3_69"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton3_69"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+LMG2L["TextButton3_69"]["BackgroundTransparency"] = 0.8;
+LMG2L["TextButton3_69"]["Size"] = UDim2.new(0, 174, 0, 28);
+LMG2L["TextButton3_69"]["BorderColor3"] = Color3.fromRGB(156, 156, 156);
+LMG2L["TextButton3_69"]["Text"] = [[FE Hax GUI V2.0.2.1]];
+LMG2L["TextButton3_69"]["Name"] = [[TextButton3]];
+LMG2L["TextButton3_69"]["Position"] = UDim2.new(0, 6, 0, 74);
+
+
+LMG2L["LocalScript_6a"] = Instance.new("LocalScript", LMG2L["TextButton3_69"]);
+
+
+
+local function C_3()
+	local script = LMG2L["LocalScript_3"];
+	local Sound = Instance.new("Sound")	
+	Sound.SoundId = "rbxassetid://7460825623"	
+	Sound.Volume = 5	
+	Sound.Parent = game:GetService("SoundService")	
+	
+	Sound:Play()	
+	
+	Sound.Ended:Connect(function()	
+		Sound:Destroy()	
+	end)	
+end;
+task.spawn(C_3);
+local function C_6()
+	local script = LMG2L["LocalScript_6"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/Eu81WV9S"))()	
+	end)	
+end;
+task.spawn(C_6);
+local function C_8()
+	local script = LMG2L["LocalScript_8"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaGunsX/LuasLegacyScripts/refs/heads/main/%5BRecharacter%5D%20Bomb%20Vest"))()	
+	end)	
+end;
+task.spawn(C_8);
+local function C_a()
+	local script = LMG2L["LocalScript_a"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:GetObjects('rbxassetid://364364477')[1].Source)()	
+	end)	
+end;
+task.spawn(C_a);
+local function C_c()
+	local script = LMG2L["LocalScript_c"];
+	local button = script.Parent	
+	local mother = button.Parent.Parent	
+	local page1 = mother["Page 1"]	
+	local page2 = mother["Page 2"]	
+	
+	local label1 = page1["Page Name"]	
+	local label2 = page2["Page Name"]	
+	
+	button.Activated:Connect(function()	
+		page1.Visible = true	
+		page2.Visible = false	
+		label2.Text = "Page 1"	
+	end)	
+end;
+task.spawn(C_c);
+local function C_d()
+	local script = LMG2L["SEClick_d"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		local Sound = Instance.new("Sound")	
+		Sound.SoundId = "rbxassetid://542332175"	
+		Sound.Volume = 5	
+		Sound.Parent = game:GetService("SoundService")	
+	
+		Sound:Play()	
+	
+		Sound.Ended:Connect(function()	
+			Sound:Destroy()	
+		end)	
+	end)	
+end;
+task.spawn(C_d);
+local function C_f()
+	local script = LMG2L["LocalScript_f"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/MagnumIceCream/SecretServicePanel/6fefdf531e86404fb41b7812e7e84b69c7ea728f/ShakesSSP"))()	
+	end)	
+end;
+task.spawn(C_f);
+local function C_13()
+	local script = LMG2L["LocalScript_13"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/MagnumIceCream/SecretServicePanel/6fefdf531e86404fb41b7812e7e84b69c7ea728f/ShakesSSP"))()	
+	end)	
+end;
+task.spawn(C_13);
+local function C_15()
+	local script = LMG2L["LocalScript_15"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://s.pufus.win/Jm0Ke0"))()	
+	end)	
+end;
+task.spawn(C_15);
+local function C_17()
+	local script = LMG2L["LocalScript_17"];
+	local button = script.Parent	
+	local mother = button.Parent.Parent	
+	local page1 = mother["Page 1"]	
+	local page2 = mother["Page 2"]	
+	
+	local label1 = page1["Page Name"]	
+	local label2 = page2["Page Name"]	
+	
+	button.Activated:Connect(function()	
+		page1.Visible = false	
+		page2.Visible = true	
+		label2.Text = "Page 2"	
+	end)	
+end;
+task.spawn(C_17);
+local function C_18()
+	local script = LMG2L["SEClick_18"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		local Sound = Instance.new("Sound")	
+		Sound.SoundId = "rbxassetid://542332175"	
+		Sound.Volume = 5	
+		Sound.Parent = game:GetService("SoundService")	
+	
+		Sound:Play()	
+	
+		Sound.Ended:Connect(function()	
+			Sound:Destroy()	
+		end)	
+	end)	
+end;
+task.spawn(C_18);
+local function C_1a()
+	local script = LMG2L["LocalScript_1a"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/ProBypasserHax1/Idkkk/refs/heads/main/SSP%20BY%20ME.lua"))()	
+	end)	
+end;
+task.spawn(C_1a);
+local function C_1c()
+	local script = LMG2L["LocalScript_1c"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/ProBypasserHax1/Ussjzbwusbdlq/refs/heads/main/Luafile33Xc3eww"))()	
+	end)	
+end;
+task.spawn(C_1c);
+local function C_1e()
+	local script = LMG2L["LocalScript_1e"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Mobile-keyboard-6975"))()	
+	end)	
+end;
+task.spawn(C_1e);
+local function C_20()
+	local script = LMG2L["LocalScript_20"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastefy.app/agqEB2qs/raw",true))()	
+	end)	
+end;
+task.spawn(C_20);
+local function C_24()
+	local script = LMG2L["LocalScript_24"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/Ljz3fwU2"))()	
+	end)	
+end;
+task.spawn(C_24);
+local function C_26()
+	local script = LMG2L["LocalScript_26"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/CsFAQyXr"))()	
+	end)	
+end;
+task.spawn(C_26);
+local function C_28()
+	local script = LMG2L["LocalScript_28"];
+	local button = script.Parent	
+	local mother = button.Parent.Parent	
+	local page1 = mother["Page 1"]	
+	local page2 = mother["Page 2"]	
+	
+	local label1 = page1["Page Name"]	
+	local label2 = page2["Page Name"]	
+	
+	button.Activated:Connect(function()	
+		page1.Visible = true	
+		page2.Visible = false	
+		label2.Text = "Page 1"	
+	end)	
+end;
+task.spawn(C_28);
+local function C_29()
+	local script = LMG2L["SEClick_29"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		local Sound = Instance.new("Sound")	
+		Sound.SoundId = "rbxassetid://542332175"	
+		Sound.Volume = 5	
+		Sound.Parent = game:GetService("SoundService")	
+	
+		Sound:Play()	
+	
+		Sound.Ended:Connect(function()	
+			Sound:Destroy()	
+		end)	
+	end)	
+end;
+task.spawn(C_29);
+local function C_2b()
+	local script = LMG2L["LocalScript_2b"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/3XPaYv08"))()	
+	end)	
+end;
+task.spawn(C_2b);
+local function C_2f()
+	local script = LMG2L["LocalScript_2f"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/ProBypasserHax1/Idkkk/refs/heads/main/Red%20Sword%20Pickaxe.txt"))()	
+	end)	
+end;
+task.spawn(C_2f);
+local function C_31()
+	local script = LMG2L["LocalScript_31"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastefy.app/agqEB2qs/raw"))()	
+	end)	
+end;
+task.spawn(C_31);
+local function C_33()
+	local script = LMG2L["LocalScript_33"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/JgnY49aq"))()	
+	end)	
+end;
+task.spawn(C_33);
+local function C_35()
+	local script = LMG2L["LocalScript_35"];
+	local button = script.Parent	
+	local mother = button.Parent.Parent	
+	local page1 = mother["Page 1"]	
+	local page2 = mother["Page 2"]	
+	local page3 = mother["Page 3"]	
+	
+	local label1 = page1["Page Name"]	
+	local label2 = page2["Page Name"]	
+	local label3 = page3["Page Name"]	
+	
+	button.Activated:Connect(function()	
+		page1.Visible = false	
+		page2.Visible = false	
+	   page3.Visible = true	
+		label3.Text = "Page 3"	
+	end)	
+end;
+task.spawn(C_35);
+local function C_36()
+	local script = LMG2L["SEClick_36"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		local Sound = Instance.new("Sound")	
+		Sound.SoundId = "rbxassetid://542332175"	
+		Sound.Volume = 5	
+		Sound.Parent = game:GetService("SoundService")	
+	
+		Sound:Play()	
+	
+		Sound.Ended:Connect(function()	
+			Sound:Destroy()	
+		end)	
+	end)	
+end;
+task.spawn(C_36);
+local function C_38()
+	local script = LMG2L["LocalScript_38"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/sigmaballs4141/asd/refs/heads/main/LuaMayGayV4.1.lua"))()	
+	end)	
+end;
+task.spawn(C_38);
+local function C_3a()
+	local script = LMG2L["LocalScript_3a"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://rawscripts.net/raw/Client-Replication-the-ss-loadstring-script-27393"))()	
+	end)	
+end;
+task.spawn(C_3a);
+local function C_3c()
+	local script = LMG2L["LocalScript_3c"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		pe = Instance.new("ParticleEmitter",game.Players.LocalPlayer.Character.Torso)	
+	pe.Texture = "http://roblox.com/asset/?id=127476787"	
+	pe.VelocitySpread = 50	
+	end)	
+end;
+task.spawn(C_3c);
+local function C_3e()
+	local script = LMG2L["LocalScript_3e"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastefy.app/ORe0fQ07/raw",true))()	
+	end)	
+end;
+task.spawn(C_3e);
+local function C_41()
+	local script = LMG2L["LocalScript_41"];
+	local imageLabel = script.Parent	
+	
+	wait(2)	
+	
+	while true do	
+		imageLabel.Rotation = imageLabel.Rotation + 1	
+		wait(0.01)	
+	end	
+end;
+task.spawn(C_41);
+local function C_45()
+	local script = LMG2L["LocalScript_45"];
+	local Players = game:GetService("Players")	
+	
+	local userId = 8541236496	
+	local imageLabel = script.Parent	
+	
+	local content, isReady = Players:GetUserThumbnailAsync(	
+		userId,	
+		Enum.ThumbnailType.AvatarThumbnail,	
+		Enum.ThumbnailSize.Size420x420	
+	)	
+	
+	imageLabel.Image = content	
+end;
+task.spawn(C_45);
+local function C_4a()
+	local script = LMG2L["LocalScript_4a"];
+	local button = script.Parent	
+	local creditsGui = button.Parent:WaitForChild("CreditsGUI")	
+	
+	creditsGui.Visible = false	
+	
+	button.MouseButton1Click:Connect(function()	
+		creditsGui.Visible = not creditsGui.Visible	
+	end)	
+end;
+task.spawn(C_4a);
+local function C_4b()
+	local script = LMG2L["SEClick_4b"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		local Sound = Instance.new("Sound")	
+		Sound.SoundId = "rbxassetid://82845990304289"	
+		Sound.Volume = 5	
+		Sound.Parent = game:GetService("SoundService")	
+	
+		Sound:Play()	
+	
+		Sound.Ended:Connect(function()	
+			Sound:Destroy()	
+		end)	
+	end)	
+end;
+task.spawn(C_4b);
+local function C_50()
+	local script = LMG2L["LocalScript_50"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/MPNijDsd"))()	
+	end)	
+end;
+task.spawn(C_50);
+local function C_52()
+	local script = LMG2L["LocalScript_52"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/Q02wdXef"))()	
+	end)	
+end;
+task.spawn(C_52);
+local function C_54()
+	local script = LMG2L["LocalScript_54"];
+	local button = script.Parent	
+	local mother = button.Parent.Parent	
+	local page1 = mother["Page 1"]	
+	local page2 = mother["Page 2"]	
+	local page3 = mother["Page 3"]	
+	
+	local label1 = page1["Page Name"]	
+	local label2 = page2["Page Name"]	
+	local label3 = page3["Page Name"]	
+	
+	button.Activated:Connect(function()	
+		page1.Visible = false	
+		page2.Visible = true	
+	   page3.Visible = false	
+		label2.Text = "Page 2"	
+	end)	
+end;
+task.spawn(C_54);
+local function C_55()
+	local script = LMG2L["SEClick_55"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		local Sound = Instance.new("Sound")	
+		Sound.SoundId = "rbxassetid://542332175"	
+		Sound.Volume = 5	
+		Sound.Parent = game:GetService("SoundService")	
+	
+		Sound:Play()	
+	
+		Sound.Ended:Connect(function()	
+			Sound:Destroy()	
+		end)	
+	end)	
+end;
+task.spawn(C_55);
+local function C_57()
+	local script = LMG2L["LocalScript_57"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastefy.app/RX1PYZs1/raw"))()	
+	end)	
+end;
+task.spawn(C_57);
+local function C_5b()
+	local script = LMG2L["LocalScript_5b"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/2b6xi6dd"))()	
+	end)	
+end;
+task.spawn(C_5b);
+local function C_5d()
+	local script = LMG2L["LocalScript_5d"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/1sRPZUvM"))()	
+	end)	
+end;
+task.spawn(C_5d);
+local function C_5f()
+	local script = LMG2L["LocalScript_5f"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/1nM6pGVM"))()	
+	end)	
+end;
+task.spawn(C_5f);
+local function C_61()
+	local script = LMG2L["LocalScript_61"];
+	local button = script.Parent	
+	local mother = button.Parent.Parent	
+	local page1 = mother["Page 1"]	
+	local page2 = mother["Page 2"]	
+	local page3 = mother["Page 3"]	
+	
+	local label1 = page1["Page Name"]	
+	local label2 = page2["Page Name"]	
+	local label3 = page3["Page Name"]	
+	
+	button.Activated:Connect(function()	
+		page1.Visible = false	
+		page2.Visible = false	
+	   page3.Visible = true	
+		label2.Text = "Page 3"	
+	end)	
+end;
+task.spawn(C_61);
+local function C_62()
+	local script = LMG2L["SEClick_62"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		local Sound = Instance.new("Sound")	
+		Sound.SoundId = "rbxassetid://542332175"	
+		Sound.Volume = 5	
+		Sound.Parent = game:GetService("SoundService")	
+	
+		Sound:Play()	
+	
+		Sound.Ended:Connect(function()	
+			Sound:Destroy()	
+		end)	
+	end)	
+end;
+task.spawn(C_62);
+local function C_64()
+	local script = LMG2L["LocalScript_64"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/DmM6JmsH"))()	
+	end)	
+end;
+task.spawn(C_64);
+local function C_66()
+	local script = LMG2L["LocalScript_66"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/nTCk1iMw"))()	
+	end)	
+end;
+task.spawn(C_66);
+local function C_68()
+	local script = LMG2L["LocalScript_68"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/dPMidMa3"))()	
+	end)	
+end;
+task.spawn(C_68);
+local function C_6a()
+	local script = LMG2L["LocalScript_6a"];
+	local button = script.Parent	
+	
+	button.MouseButton1Click:Connect(function()	
+		loadstring(game:HttpGet("https://pastebin.com/raw/gr3XZwUY",true))()	
+	end)	
+end;
+task.spawn(C_6a);
+
+return LMG2L["kernel_1"], require;
